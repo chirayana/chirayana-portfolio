@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #f5f7fa, #e4efe9);
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.text h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    color: #f54e4e;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    color: #f54e4e;
+    background: #f54e4e;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ed1d1d;
+    transform: translateY(-2px);
+}
+
+.image img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.image {
+    background: #fdeaea;
+    padding: 30px;
+    border-radius: 60% 40% 50% 70% / 50% 60% 40% 50%;
+}
+
+.name {
+    font-family: 'Playfair Display', serif;
+    color: #f54e4e;
+    font-style: italic;
+}
+
+.bio {
+    margin-top: 40px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.bio h2, .bio h3 {
+    margin-top: 0;
+}
+
+ul {
+    padding-left: 20px;
+}
